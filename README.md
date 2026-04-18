@@ -1,4 +1,4 @@
- Terms of Service for Slangify
+# Terms of Service for Slangify
 
 Last updated: March 6, 2026
 
@@ -100,7 +100,7 @@ Availability of ads may vary by device, country, platform, consent status, ad ne
 
 ## 9. Support Purchases and Billing
 
-The App may offer optional support purchases, tips, or entitlements.
+The App may offer optional support purchases or tips.
 
 These purchases are processed by the relevant app store, billing provider, and our purchase infrastructure providers, including RevenueCat where used.
 
@@ -110,9 +110,9 @@ You acknowledge that:
 - taxes may apply depending on your jurisdiction
 - billing, payment processing, cancellations, and refunds are generally handled under the rules of the app store or platform through which the purchase was made
 - we do not receive your full payment card information
-- purchase restoration and entitlement handling may depend on the app store, device state, provider systems, and account status
+- purchase restoration and purchase status handling may depend on the app store, device state, provider systems, and account status
 
-We do not guarantee that any support purchase will permanently unlock the same bonus amount, same promotional terms, or identical future benefits unless explicitly stated by us.
+Unless explicitly stated by us, support purchases should be treated as optional tips and should not be assumed to unlock app features, bonus amounts, or future benefits.
 
 ## 10. Availability and Changes
 
